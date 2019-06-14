@@ -22,4 +22,5 @@ This page will attempt to summarise the most important results collected:
 9. 77% of participants said they would prefer if frequency of a drill being performed was factored into schedule generation, while 22% said they would prefer if it was only based on their priority. This leads me to conclude that occurance of a drill should be carefully measured, and that variance of practice is likely an important quality that people are after.
 10. 55% of participants said that they do not want to have the file emailed to them while 44% would like that option.
 11. Participants were split on the generated file being a spreadsheet or being a image and one user suggested the option to export or import training schedules.
+12. The most desired statistics for tracking were, Total Time Practicing drills (90%), Average Practice Session Length (90%), Least Practiced Drills (83%). This indicates that participants are more interested in things like progression, finding what they're missing and keeping good upkeep on their session time. The other more tangential statistics weren't received too highly. 
 
