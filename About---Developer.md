@@ -2,3 +2,7 @@ GitGudder is a training routine manager themed around competitive video gaming, 
 
 Since I'm developing GitGudder by myself at the moment, it's very likely that development will be quite slow, though that's why it's overall scope is quite low. The project focuses on showing a variety of skills I've developed to an adequate level rather than relying on a very technically deep algorithm or a very deep back-end optimisation. 
 
+### Me
+
+I am a 23 year old Swinburne University Graduate from Australia interested in professional software development, and have built my portfolio with many different projects. Through developing GitGudder, I wish to show my strengths and weaknesses as a developer in an isolated environment, since most of my projects in University were team-driven. I focus on software development, and have a good handle on creating software solutions through SDK's, external libraries, as well as working with many IDE's, interfaces and languages. On top of this, I posit many helpful soft-skills supported through my games development degree. Working on my final year project (which emphasized both software and games development skills) taught me crucial team leading skills,  task and backlog management/leadership, sprint/agile leadership, including running better meetings, and many other production skills. 
+
