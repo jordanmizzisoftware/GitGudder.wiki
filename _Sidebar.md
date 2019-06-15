@@ -3,7 +3,7 @@
 
  **Introduction**
 * [Home](https://github.com/jordanmizzisoftware/GitGudder/wiki)
-* [About](https://github.com/jordanmizzisoftware/GitGudder/wiki/About)
+* [About Development and Developer](https://github.com/jordanmizzisoftware/GitGudder/wiki/About-Development-and-Developer)
 ***
 **Method**
 * [Tools and Practices](https://github.com/jordanmizzisoftware/GitGudder/wiki/Tools-and-Practices)
