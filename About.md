@@ -1,1 +1,4 @@
-(Under Construction)
+GitGudder is a training routine manager themed around competitive video gaming, and is my first developed desktop application. Creating GitGudder is as much about providing esports communities with an aesthetically pleasing and lightweight application for managing their drills, as it is a platform for me to continue developing key software skills I gained in University. For this reason, I intend on keeping GitGudder entirely free for users, as I'm interested in lowering the bar to entry for both the application and my learning as much as possible. I will keep the source code, documentation and application publicly available where I can for that purpose. 
+
+Since I'm developing GitGudder by myself at the moment, it's very likely that development will be quite slow, though that's why it's overall scope is quite low. The project focuses on showing a variety of skills I've developed to an adequate level rather than relying on a very technically deep algorithm or a very deep back-end optimisation. 
+
