@@ -29,7 +29,7 @@ Asana, setup in simple kanban board for direct task tracking, as well as a separ
 
 I am very confident in task tracking through Asana, have done it for my entire degree, and was able to deliver my final project team very heavy Asana management for many facets of the project. I've picked up useful skills along the way with task tracking systems and understand how to use them basically as the web of an entire project.
 ## **Interface Framework**
-Needs Research
+I've decided to use Qt Jambi as the GUI framework, since it's very reliable, is great for making rich GUI's, and seems like a great candidate based on my research.
 
 While I've used a C++ framework to produce windows that can open and very basic graphical user interfaces, I haven't learnt much beyond that, this will be a very core part of the project, and will heavily define the aesthetic and UX/UI. 
 ## **Documentation**
