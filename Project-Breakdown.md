@@ -40,6 +40,7 @@ The website is made from many components, a few of which have been initialized. 
 Any user could access the webpage, in fact it's probably the most accessible way of downloading the application. it's crucial that it's easy to learn the application with a quick browse, what it does and how it will help practice. Nailing the aesthetic and information architecture is essential. 
 ### 5. Application 
 **Development and What the user sees**
+
  The payload of the project, the application is the most important aspect of the project, and thus it's very thorough, multi-faceted and at the center of the user's vision in my diagram. GitGudder will be stored locally, so storage size is an important consideration. 
 
 There's a noticeably crucial dependency between the UI and the entire application. If the UI is poor, no one will want to use it. The UI will directly access 
