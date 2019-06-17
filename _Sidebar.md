@@ -11,6 +11,7 @@
 ***
 **Research**
 * [Outcomes of GitGudder Survey v1.1](https://github.com/jordanmizzisoftware/GitGudder/wiki/Outcomes-of-GitGudder-Survey-v1.1)
+* [User Stories]() 
 
 
 
