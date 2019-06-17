@@ -43,7 +43,7 @@ Any user could access the webpage, in fact it's probably the most accessible way
 
  The payload of the project, the application is the most important aspect of the project, and thus it's very thorough, multi-faceted and at the center of the user's vision in my diagram. GitGudder will be stored locally, so storage size is an important consideration. 
 
-There's a noticeably crucial dependency between the UI and the entire application. If the UI is poor, no one will want to use it. The UI will directly access 
+There's a noticeably crucial dependency between the UI and the entire application. If the UI is poor, no one will want to use it. The UI will directly access all of the active components of the application, as indicated in the diagram. 
 
 The core design pillars are also illustrated here, since the application will be a symbiosis of a routine manager, that tracks your progression, and also regulates practice with other life priorities in mind, similar to a coach or a sports psychologist.
 
